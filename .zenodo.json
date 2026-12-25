@@ -1,0 +1,15 @@
+{
+  "title": "prisma-repo: revisión sistemática PRISMA 2020 de las dimensiones conductuales del riesgo del inversionista — identificación, cribado y síntesis temática",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Quintero-Avellaneda, Diego Fernando",
+      "affiliation": "Universidad Nacional de Colombia, Sede Manizales",
+      "orcid": "0009-0008-2422-5374"
+    }
+  ],
+  "description": "Repositorio de soporte de la revisión sistemática PRISMA 2020 que sustenta la taxonomía de perfiles de riesgo conductual de la tesis doctoral de Diego Fernando Quintero Avellaneda (Doctorado en Administración, Universidad Nacional de Colombia, sede Manizales): ecuaciones de búsqueda, metadatos de identificación de Scopus y Web of Science, deduplicación, resolución de DOI, decisiones de cribado con doble revisión humana independiente, síntesis temática y diagrama de flujo.",
+  "license": "CC-BY-4.0",
+  "version": "1.1.0",
+  "keywords": ["PRISMA 2020", "systematic review", "behavioral finance", "investor risk profile", "risk tolerance"]
+}
